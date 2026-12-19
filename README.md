@@ -3,7 +3,7 @@
 > Status: Private Core / Public Showcase
 > Source code: not public
 
-**Dari brief ruang satu paragraf jadi denah interior SVG yang bisa diedit.** Enam ruang, 31 simbol furnitur, dan quality gate otomatis — dibuat untuk alur kerja AI yang teliti, bukan gambar acak.
+**Dari satu paragraf brief ruang jadi denah interior SVG yang siap diedit — tanpa software CAD.** Enam ruang, 31 simbol furnitur top-down, dan cek kualitas otomatis: dibuat untuk alur kerja AI yang teliti, bukan gambar acak.
 
 ![Denah apartemen dalam format SVG](assets/hero-floorplan.png)
 
