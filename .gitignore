@@ -1,0 +1,24 @@
+# secret & env
+.env
+.env.*
+*.pem
+*.key
+*.session
+
+# cache & build
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+*.log
+dist/
+build/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
